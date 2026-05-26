@@ -1,0 +1,14 @@
+FastBox ASCII Route Visualization
+
+P1: A2 (56, 62) -> W4 (95, 45) -> Destination (97, 43) [distance: 45.37]
+P2: A3 (25, 39) -> W2 (34, 36) -> Destination (39, 29) [distance: 18.09]
+P3: A1 (56, 80) -> W5 (79, 75) -> Destination (70, 85) [distance: 36.99]
+P4: A1 (56, 80) -> W5 (79, 75) -> Destination (84, 71) [distance: 29.94]
+P5: A2 (56, 62) -> W4 (95, 45) -> Destination (103, 47) [distance: 50.79]
+P6: A1 (56, 80) -> W5 (79, 75) -> Destination (85, 72) [distance: 30.25]
+P7: A3 (25, 39) -> W2 (34, 36) -> Destination (24, 43) [distance: 21.69]
+P8: A3 (25, 39) -> W2 (34, 36) -> Destination (24, 35) [distance: 19.54]
+P9: A3 (25, 39) -> W2 (34, 36) -> Destination (24, 39) [distance: 19.93]
+P10: A2 (56, 62) -> W4 (95, 45) -> Destination (93, 41) [distance: 47.02]
+P11: A3 (25, 39) -> W2 (34, 36) -> Destination (44, 42) [distance: 21.15]
+P12: A2 (56, 62) -> W1 (45, 66) -> Destination (37, 72) [distance: 21.7]
